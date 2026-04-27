@@ -1,0 +1,82 @@
+body {
+	background-color: #D2C2A3;
+	color: black;
+	font-family: avenir;
+}
+
+h1, h2 {
+	font-weight: 800;
+	font-size: 30px;
+	color: #6B4F3A;
+}
+
+a {
+	color: black;
+}
+
+a:hover {
+	color: blueviolet;
+}
+
+/*Custom design with class (99% of your design) */
+
+.container {
+	width: 700px;
+	margin: 40px auto;
+}
+.card-beige {
+	background-color: #DACCB0;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+	border-radius: 20px;
+	margin: 20px 0px;
+	text-align: center;
+}
+
+.img-circle {
+	border-radius: 50%;
+	width: 150px;
+}
+
+.btn-brown {
+	background-color: #6B4F3A;
+	color: white;
+	padding: 10px 15px;
+	border-radius: 20px;
+}
+.btn-brown:hover {
+	background-color: #1A120B;
+	color: white;
+}
+
+@media (max-width: 760px) {
+	.container {
+		width: 600px;
+	}
+}
+
+@media (max-width: 500px) {
+	.container {
+		width: 400px;
+	}
+}
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+
+.list-inline i {
+	font-size: 30px;
+	color: #6B4F3A;
+}
+
+.list-inline i:hover {
+	font-size: 30px;
+	color: #1A120B;
+}
